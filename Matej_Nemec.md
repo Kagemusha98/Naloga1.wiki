@@ -4,5 +4,5 @@ V prostem cajtu vozim MTB, gledam serije, gikam...
 Trenutno mi je malo doučas v MB, tko da mi lahko priporocate kaj delat...
 Lp.Matej
 
-Sem Nina, v prostem dnevu rada pečem, poslušam glasbo in redno treniram.
+
 
