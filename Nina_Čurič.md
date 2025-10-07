@@ -1,0 +1,1 @@
+Sem Nina, v prostem dnevu rada pečem, poslušam glasbo in redno treniram.
